@@ -1,0 +1,11 @@
+[project]
+name = "mlops-zoomcamp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
